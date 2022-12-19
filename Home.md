@@ -6,6 +6,9 @@
   A coffee shop needs automatic paper cup crushing machine to provide more space in bins to reduce manual effort.
 
 ## 1.1 Questions and answers
+   Table 1: Questions and answers
+
+
 |Sl.no|Questions|Answers|Objective/Function/Constraint|
 |-----|---------|-------|-----------------------------|
 |1|Should be the machine semiautomatic or automatic?|The machine should be semi automatic|Objective|

@@ -21,6 +21,7 @@
 
 
  ## 1.2 Basic survey and requirements
+  Table 2: Observation from a literature survey
 
 |Sl.no|Observations from surveys|Requirements|
 |-----|-------------------------|------------|
@@ -30,6 +31,8 @@
 |4|Materials to be used|Materials used to build,must be non toxic and light weight|
 
  ## 1.3 Identifying client's Objectives
+ Step 1:Prepare a list of design objectives
+     Table 3: Objectives identified
 
 |Sl.no|Objectives|
 |-----|----------|
@@ -44,6 +47,81 @@
  Design a semi automatic tea cup crushing machine,
  which is able to accurate and hygienic crushing process,
  it should be portable and user friendly.
+
+
+## 1.4 Identifying constraints
+ Step 1: Prepare a list of design constraints
+   Table 4: Identified Constraints
+
+|Sl.no|Constraints|
+|-----|-----------|
+|01|Machine should be less weighted|
+|02|Machine should crush at least 5 to 6 cups per minute|
+|03|Machine should crush one paper at time|
+|04|The machine should work 4 hours continuously|
+|05|It should be made up of non toxic material|
+|06|Cost of the machine should be within Rs-4000|
+
+
+ ## Problem definition version 1.2:-
+
+  Design a semi-automatic tea cup crushing machine,which is able to do accurate and hygienic
+  crushing process,it should be portable and user-friendly. Machine must not exceed the volume
+  of 1.5 cubic feet,should be able to crush at least 5 to 6 tea cups per minute, budget to build
+  should not exceed for Rs.4000 and it should work for 4 hours continuously.
+
+ ##  1.5 Establish Functions
+  Step 1: prepare a list of design of functions 
+|Sl.no|Functions|
+|-----|---------|
+|01|Crush the tea cup.|
+|02|Crushing is done safely.|
+|03|Sounding after the tea cup is crushed.|
+|04|Hold the tea cup.|
+
+ ## Problem definition version 1.3:-
+
+ Design a semi-automatic tea cup crushing machine,which is able to do accurate and hygienic crushing
+ process,it should be portable and user-friendly. Machine must not exceed the volume of 1.5feet,
+ should be able to crush at least 5 to 6 tea cups per minute,budget to build should not exceed
+ Rs.4000 and it should work for 4 hours continuously. machine shouuld indicate the after the tea
+ cup is crushed.
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   
 
 

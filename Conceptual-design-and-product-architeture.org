@@ -1,0 +1,12 @@
+* Activity-1
+
+* 2.1-Function
+
+|SR NO1 |Functions|       
+|1|Placing paper|
+|2|sense the paper|
+|3|orient the cup in between the blade|
+|3|crush the paper|
+|4|move from storage to trash-bin|
+|5|indication after dustbin is filled|
+|6|check if the cup is trashed|

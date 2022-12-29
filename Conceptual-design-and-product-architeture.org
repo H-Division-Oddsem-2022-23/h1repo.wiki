@@ -10,3 +10,7 @@
 |4|move from storage to trash-bin|
 |5|indication after dustbin is filled|
 |6|check if the cup is trashed|
+
+* 2.2-Function tree
+
+![fun tree 1](https://user-images.githubusercontent.com/119940409/209988854-7837796b-cabf-4dbb-bba5-8104aa15ad16.png)

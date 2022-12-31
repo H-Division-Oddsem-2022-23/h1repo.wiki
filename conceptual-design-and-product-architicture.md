@@ -9,8 +9,7 @@
 |5|Move from storage to trash bin|
 |6|Indication after dustbin is filled|
 |7|Check if the cup is trashed|
-
-#2.3 morphological chart
+# 2.3 morphological chart
 |SL NO|SUBFUNTION|MEAN 1|MEAN2|MEAN3|MEAN4|
 |----|-----------|-----|-----|-----|-----|
 |1|MOTOR|DC MOTOR|SERVO MOTOR|STEPPER MOTOR|LINEAR|

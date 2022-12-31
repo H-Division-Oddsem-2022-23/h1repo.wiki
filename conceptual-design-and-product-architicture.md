@@ -1,6 +1,7 @@
 # activity-1
 # 2.1 Function
 |SL NO|FUNCTION|
+|----|--------|
 |1||
 |2||
 |3||

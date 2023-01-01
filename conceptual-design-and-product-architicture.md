@@ -34,9 +34,13 @@
 |5|DUSTBIN|METAL BIN![METAL](https://user-images.githubusercontent.com/121560057/210148796-0b5e45b9-1dd4-4a2d-93f4-445fffab2350.jpeg)|PLASTIC BIN![WhatsApp Image 2022-12-31 at 9 43 28 PM](https://user-images.githubusercontent.com/121560057/210149435-b6d13da4-0753-4dd1-beac-d0c7a58e7143.jpeg)|
 |6|WHEEL|CIRCULAR WHEEL![CIRCULAR](https://user-images.githubusercontent.com/121560057/210148857-d9aac91a-418f-49a9-b344-49306a780a29.jpeg)|ROTARY WHEEL![ROTATORY WHEEL](https://user-images.githubusercontent.com/121560057/210148873-b115e156-6fc4-4876-87de-05c750d83fd0.jpeg)|
 
-
-
-
+###2.1 CONCEPT GENERATION
+# 2.6.1 Concept-1
+![WhatsApp Image 2023-01-01 at 10 05 42 AM](https://user-images.githubusercontent.com/121560057/210163107-e4d86bce-728a-4281-a442-867dbec40d43.jpeg)
+# 2.6.2 Concept-3
+![WhatsApp Image 2023-01-01 at 11 12 26 AM](https://user-images.githubusercontent.com/121560057/210162967-6f946c2b-8034-4ffd-b1f2-3f315dfab893.jpeg)
+# 2.6.3 Concept-3
+![WhatsApp Image 2023-01-01 at 11 30 20 AM](https://user-images.githubusercontent.com/121560057/210163160-038b23c8-77cf-4f7d-99e8-732a87f124c8.jpeg)
 
 
 

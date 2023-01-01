@@ -10,6 +10,18 @@
 |6|Indication after dustbin is filled|
 |7|Check if the cup is trashed|
 # 2.2 FUNCTION TREE
+![WhatsApp Image 2023-01-01 at 9 24 39 AM (1)](https://user-images.githubusercontent.com/119940409/210161076-900dbfe1-ffb6-45c0-b2f7-5502dfd130b9.jpeg)
+
+# 2.3-FUNCTION CLUSTERING
+![WhatsApp Image 2023-01-01 at 9 39 13 AM](https://user-images.githubusercontent.com/119940409/210161098-69ba56eb-93ce-45fc-9827-dca394332222.jpeg )
+
+# 2.4-SUB SYSTEMS IDENTIFIED
+|UNITS|
+|----|
+1-Paper handling unit
+2-Crushing unit
+3-Trash unit
+
 
 # 2.3 morphological chart
 |SL NO|SUBFUNTION|MEAN 1|MEAN2|MEAN3|MEAN4|

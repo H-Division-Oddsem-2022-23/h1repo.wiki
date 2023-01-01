@@ -1,6 +1,6 @@
-# activity-1
-# 2.1 Function
-|SL NO|FUNCTION|
+# Activity-1
+# 2.1 Functions
+|Sl.NO|Functions|
 |----|--------| 
 |1|Placing paper|
 |2|Sense the paper|
@@ -23,8 +23,8 @@
 3-Trash unit
 
 
-# 2.3 morphological chart
-|SL NO|SUBFUNTION|MEAN 1|MEAN2|MEAN3|MEAN4|
+# 2.3 Morphological chart
+|Sl.No|SUBFUNTION|MEAN 1|MEAN2|MEAN3|MEAN4|
 |----|-----------|-----|-----|-----|-----|
 |1|MOTOR|DC MOTOR![TRIVENI](https://user-images.githubusercontent.com/121560057/210144279-c74e847b-1a82-43b1-bb77-d8eac548565a.jpeg)|SERVO MOTOR![SERVO](https://user-images.githubusercontent.com/121560057/210144565-34eaa770-efd1-47d6-b9dd-239555fdeb15.jpeg)|STEPPER MOTOR![STEPPER](https://user-images.githubusercontent.com/121560057/210144905-448ac122-2f83-48df-892b-a34a872e3333.jpeg)|LINEAR MOTOR![LINEAR](https://user-images.githubusercontent.com/121560057/210145665-cc2bffd3-cdbc-4eb6-983e-3f9e55e4090a.jpeg)|
 |2|SENSOR|FLEX SENSOR![FLEX](https://user-images.githubusercontent.com/121560057/210146010-a3ff6bac-759a-459a-b03a-1f2d2c35bb71.jpeg)|THERMISTOR SENSOR![THERMISTOR](https://user-images.githubusercontent.com/121560057/210147125-85c36add-46e9-41e3-b6c3-dc3232c7549d.jpeg)|ULTRASONIC SENSOR![ULTRA](https://user-images.githubusercontent.com/121560057/210149202-89d6e291-1147-4015-ae6d-e7787b4cdcd6.jpeg)|PROXIMITY SENSOR![PROXIMITY](https://user-images.githubusercontent.com/121560057/210148526-eb5fe2cd-5779-429f-8a8b-9e5483e20b8e.jpg)|
@@ -37,7 +37,7 @@
 ###2.1 CONCEPT GENERATION
 # 2.6.1 Concept-1
 ![WhatsApp Image 2023-01-01 at 10 05 42 AM](https://user-images.githubusercontent.com/121560057/210163107-e4d86bce-728a-4281-a442-867dbec40d43.jpeg)
-# 2.6.2 Concept-3
+# 2.6.2 Concept-2
 ![WhatsApp Image 2023-01-01 at 11 12 26 AM](https://user-images.githubusercontent.com/121560057/210162967-6f946c2b-8034-4ffd-b1f2-3f315dfab893.jpeg)
 # 2.6.3 Concept-3
 ![WhatsApp Image 2023-01-01 at 11 30 20 AM](https://user-images.githubusercontent.com/121560057/210163160-038b23c8-77cf-4f7d-99e8-732a87f124c8.jpeg)

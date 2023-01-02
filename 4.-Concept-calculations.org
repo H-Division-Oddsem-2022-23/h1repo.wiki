@@ -1,4 +1,4 @@
-|Terms|Triveni|Abhindhan|Aditya|Janhavi|
+|Terms|Concept 2|Concept 3|Concept 4|Concept 1|
 |Asthetic(4)|++|datum|-|+|
 |Cost(2)|-|datum|+|++|
 |Ease to use(4)|+|datum|+|++|

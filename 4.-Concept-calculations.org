@@ -11,4 +11,4 @@
 |- Score|5|datum|11|3|
 |Total score|35|datum|14|36|
 
- From the above concept calculations Concept 1 is selected...
+| From the above concept calculations Concept 1 is selected...|

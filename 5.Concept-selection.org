@@ -1,9 +1,9 @@
 # Pugh chart
-||concept 1|concept 2|concept 3|concept4|
-|Asthetic(3)|+|+|datum|+|
-|Cost(2)|++|+|datum|-|
-|Portability(4)|+|+|datum|+|
-|Installation(1)|+|-|datum|+|
+||Weightage|concept 1|concept 2|concept 3|concept4|
+|Asthetic|3|+|+|datum|+|
+|Cost|2|++|+|datum|-|
+|Portability|4|+|+|datum|+|
+|Installation|1|+|-|datum|+|
 |+Score|12|9|0|8|
 |-Score|0|-1|0|-2|
 |Total|12|8|0|6|

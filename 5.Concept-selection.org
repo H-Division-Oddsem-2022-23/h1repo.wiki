@@ -4,8 +4,8 @@
 |Cost|2|++|+|datum|-|
 |Portability|4|+|+|datum|+|
 |Installation|1|+|-|datum|+|
-|+Score|12|9|0|8|
-|-Score|0|-1|0|-2|
-|Total|12|8|0|6|
+|+Score|0|12|9|0|8|
+|-Score|0|0|-1|0|-2|
+|Total|0|12|8|0|6|
 
 from the above calculations ,concept 1 is selected....

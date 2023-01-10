@@ -1,5 +1,5 @@
 # Pugh chart
-||Weightage|Concept 1|Concept 2|Concept 3|Concept4|
+|Objective|Weightage|Concept 1|Concept 2|Concept 3|Concept4|
 |Asthetic|3|+|+|datum|+|
 |Cost|2|++|+|datum|-|
 |Portability|4|+|+|datum|+|

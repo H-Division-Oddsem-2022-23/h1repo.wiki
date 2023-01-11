@@ -1,11 +1,11 @@
 # Pugh chart
 |Objective|Weightage|Concept 1|Concept 2|Concept 3|Concept4|
 |Asthetic|3|+|+|datum|+|
-|Cost|2|++|+|datum|-|
+|Cost|2|-|+|datum|++|
 |Portability|4|+|+|datum|+|
 |Installation|1|+|-|datum|+|
-|+Score|0|12|9|0|8|
-|-Score|0|0|-1|0|-2|
-|Total|0|12|8|0|6|
+|+Score|0|8|9|0|12|
+|-Score|0|-2|-1|0|0|
+|Total|0|6|8|0|12|
 
 from the above calculations ,concept 1 is selected....

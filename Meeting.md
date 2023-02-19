@@ -1,12 +1,4 @@
 
-10. Scrum meeting
-[Jump to bottom](https://github.com/H-Division-Oddsem-2022-23/h1repo/wiki/10.-Scrum-meeting#wiki-pages-box)
-abhinandan976 edited this page 7 minutes ago · [1 revision](https://github.com/H-Division-Oddsem-2022-23/h1repo/wiki/10.-Scrum-meeting/_history)
- Pages 11
-Find a page…
-[Home](https://github.com/H-Division-Oddsem-2022-23/h1repo/wiki)
-[1. Team Introduction](https://github.com/H-Division-Oddsem-2022-23/h1repo/wiki/1.-Team-Introduction)
-[10. Scrum meeting](https://github.com/H-Division-Oddsem-2022-23/h1repo/wiki/10.-Scrum-meeting)
 [Meeting 1](https://github.com/H-Division-Oddsem-2022-23/h1repo/wiki/10.-Scrum-meeting#meeting-1)
 [Meeting 2](https://github.com/H-Division-Oddsem-2022-23/h1repo/wiki/10.-Scrum-meeting#meeting-2)
 [2. Problem definition](https://github.com/H-Division-Oddsem-2022-23/h1repo/wiki/2.-Problem-definition)

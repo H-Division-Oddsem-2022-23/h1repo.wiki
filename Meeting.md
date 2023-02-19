@@ -1,15 +1,4 @@
-https://github.com/H-Division-Oddsem-2022-23
-/
-[h1repo](https://github.com/H-Division-Oddsem-2022-23/h1repo)
-Public
-[Code](https://github.com/H-Division-Oddsem-2022-23/h1repo)
-[Issues](https://github.com/H-Division-Oddsem-2022-23/h1repo/issues)
-[Pull requests](https://github.com/H-Division-Oddsem-2022-23/h1repo/pulls)
-[Actions](https://github.com/H-Division-Oddsem-2022-23/h1repo/actions)
-[Projects](https://github.com/H-Division-Oddsem-2022-23/h1repo/projects)
-[Wiki](https://github.com/H-Division-Oddsem-2022-23/h1repo/wiki)
-[Security](https://github.com/H-Division-Oddsem-2022-23/h1repo/security)
-[Insights](https://github.com/H-Division-Oddsem-2022-23/h1repo/pulse)
+
 10. Scrum meeting
 [Jump to bottom](https://github.com/H-Division-Oddsem-2022-23/h1repo/wiki/10.-Scrum-meeting#wiki-pages-box)
 abhinandan976 edited this page 7 minutes ago · [1 revision](https://github.com/H-Division-Oddsem-2022-23/h1repo/wiki/10.-Scrum-meeting/_history)

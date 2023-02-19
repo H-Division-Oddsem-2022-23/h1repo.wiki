@@ -19,6 +19,7 @@ Topic discussion held in meeting 1:
 4.Project completion plan was carried out.
 
 5.Importance of attendance .
+![WhatsApp Image 2023-02-19 at 8 02 54 PM](https://user-images.githubusercontent.com/121346723/219956539-fd31f098-32e6-4f5e-ba5b-80e89fae31a4.jpeg)
 
 Meeting 2
 Team-H01

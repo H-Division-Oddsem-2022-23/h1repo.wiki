@@ -1,3 +1,3 @@
 |-----------|-|-|-|------|
-|Consumables|L|W|T|Weight(Kg)|Volume m^3|Quantity|Total weightage |Total volume m^3|Unit Embodied Energy (MJ/KG)| Unit Embodied Energy (MJ/M³)|Total Embodied Energy|
-|Acrylic sheet|0.38|0.25|0.5|0.1|4.20|08| 0.1|4.20|1840|
+|Consumables|L|W|T|Weight(Kg)|Volume m^3|Quantity|Total weightage |Total volume m^3|Unit Embodied Energy (MJ/KG)|Total Embodied Energy|
+|Acrylic sheet|0.21|0.13|0.005|1.35*10^-4|0.2|01| 1.35*10^-4|0.2|117|23.4|

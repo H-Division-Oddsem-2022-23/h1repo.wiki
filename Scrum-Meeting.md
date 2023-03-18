@@ -6,7 +6,7 @@ Date:28-01-2023
 
 Time:60 min
 
-The scrum meeting was conducted by our guider prof: Ramesh katti . This meeting was held in 'Thinkering Lab' In this meeting we had certain discussions on numerous points which is been highlighted below :
+The scrum meeting was conducted by our guider Prof: Ramesh Katti . This meeting was held in 'Thinkering Lab' In this meeting we had certain discussions on numerous points which is been highlighted below :
 
 Topic discussion held in meeting 1:
 
@@ -28,7 +28,7 @@ Date:-13-02-2023
 
 Time:60 min
 
-We had a scrum meeting conducted by our mentor prof:Ramesh katti . This meeting was conducted in 'Exploration studio' and highlighted certain important points in this metting.
+We had a scrum meeting conducted by our mentor Prof:Ramesh Katti . This meeting was conducted in 'Exploration studio' and highlighted certain important points in this metting.
 
 Topic discussion held in meeting 2:
 
